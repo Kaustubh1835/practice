@@ -1,0 +1,42 @@
+    <!DOCTYPE html>
+    <html>
+    <head>
+    <title>Calculator</title>
+    <style>
+    body { text-align:center; font-family:Arial; }
+    input { width:150px; margin:5px; }
+    button { padding:5px 10px; }
+    </style>
+    </head>
+
+    <body>
+
+    <h2>Simple Calculator</h2>
+
+    <input id="a" placeholder="Number 1"><br>
+    <input id="b" placeholder="Number 2"><br>
+
+    <button onclick="calc('+')">+</button>
+    <button onclick="calc('-')">-</button>
+    <button onclick="calc('*')">*</button>
+    <button onclick="calc('/')">/</button>
+
+    <p id="res"></p>
+
+    <script>
+    function calc(op){
+    let x = parseFloat(document.getElementById("a").value);
+    let y = parseFloat(document.getElementById("b").value);
+    let r;
+
+    if(op==='+') r=x+y;
+    if(op==='-') r=x-y;
+    if(op==='*') r=x*y;
+    if(op==='/') r=x/y;
+
+    document.getElementById("res").innerText = "Result: " + r;
+    }
+    </script>
+
+    </body>
+    </html>

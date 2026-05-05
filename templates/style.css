@@ -1,0 +1,32 @@
+body {
+    background-color: lightgray;
+    text-align: center;
+    font-family: Arial;
+}
+
+.calculator {
+    background-color: white;
+    width: 300px;
+    margin: auto;
+    padding: 10px;
+    border: 1px solid black;
+}
+
+#display {
+    width: 90%;
+    height: 40px;
+    font-size: 18px;
+    margin: 10px;
+    text-align: right;
+}
+
+button {
+    width: 60px;
+    height: 40px;
+    margin: 5px;
+    font-size: 16px;
+}
+
+.zero {
+    width: 130px;
+}
